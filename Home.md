@@ -2,6 +2,8 @@ En base a su repositorio creado en la clase 1, ejecutar las siguientes intruccio
 
 1.    Clonar (git clone) el repositorio en sus máquinas personales; usar git-bash
 
+![imagen](https://github.com/user-attachments/assets/ab7ab560-73cb-4e9c-983c-3157722d86a8)
+
 
 2.    Crear un proyecto con el IDE de programación Netbeans, llamado proyecto01, el proyecto debe ser ubicado en la carpeta creada mediante el proceso de clonación.
 
